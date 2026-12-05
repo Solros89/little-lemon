@@ -3,7 +3,7 @@ import bruschetta from './assets/bruschetta.jpg';
 import lemonDessert from './assets/lemon-dessert.jpg';
 // Customer photos from Unsplash: Grace Anne Bobadilla, Toni Koraza, Enes Dogan, Yasin Onus
 import sara from './assets/testimonials/sara.jpg';
-import jonas from './assets/testimonials/jonas.jpg';
+import emma from './assets/testimonials/jonas.jpg';
 import tilly from './assets/testimonials/tilly.jpg';
 import ali from './assets/testimonials/ali.jpg';
 
@@ -52,7 +52,7 @@ export const testimonials = [
     review: 'Came for the bruschetta, stayed for the lemon dessert. Ask for the table by the window if you can get it.',
   },
   {
-    id: 2, name: 'Jonas', rating: 4, photo: jonas,
+    id: 2, name: 'Emma', rating: 4, photo: emma,
     review: 'Generous with the feta. It gets loud on Fridays, so book early if you want to talk.',
   },
   {
