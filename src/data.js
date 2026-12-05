@@ -3,7 +3,7 @@ import bruschetta from './assets/bruschetta.jpg';
 import lemonDessert from './assets/lemon-dessert.jpg';
 // Customer photos from Unsplash: Grace Anne Bobadilla, Toni Koraza, Enes Dogan, Yasin Onus
 import sara from './assets/testimonials/sara.jpg';
-import emma from './assets/testimonials/jonas.jpg';
+import emma from './assets/testimonials/emma.jpg';
 import tilly from './assets/testimonials/tilly.jpg';
 import ali from './assets/testimonials/ali.jpg';
 
