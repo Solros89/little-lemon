@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Then open the address Vite prints in the terminal (usually http://localhost:5173).
+`npm start` works too. Then open the address Vite prints in the terminal (usually http://localhost:5173).
 
 Other commands:
 
